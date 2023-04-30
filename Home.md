@@ -1,0 +1,1 @@
+Some of the additions from my helper take some work to setup, and how that's done is not always entirely obvious from the Loenn descriptions. In the following pages I describe in some details how those are to be properly set up:
